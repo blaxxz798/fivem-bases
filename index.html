@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FiveM Base Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>FiveM Server Base Studio</h1>
+<p>Choose a package. Customize your server.</p>
+</header>
+
+<section class="packages">
+<div class="card">
+<h2>Starter</h2>
+<ul>
+<li>QBCore Setup</li>
+<li>Jobs</li>
+<li>Inventory</li>
+<li>Housing</li>
+</ul>
+<button onclick="selectPackage('Starter')">Select</button>
+</div>
+
+<div class="card">
+<h2>Advanced</h2>
+<ul>
+<li>Gang Territories</li>
+<li>Drug Systems</li>
+<li>Businesses</li>
+<li>Phone</li>
+</ul>
+<button onclick="selectPackage('Advanced')">Select</button>
+</div>
+
+<div class="card">
+<h2>Premium</h2>
+<ul>
+<li>Custom UI</li>
+<li>Optimization</li>
+<li>Priority Support</li>
+<li>Custom Integrations</li>
+</ul>
+<button onclick="selectPackage('Premium')">Select</button>
+</div>
+</section>
+
+<section class="form">
+<h2>Order Form</h2>
+<form id="orderForm">
+<input type="text" placeholder="Server Name" required>
+<input type="text" id="package" placeholder="Selected Package" required readonly>
+
+<label><input type="checkbox"> Gang Territories</label>
+<label><input type="checkbox"> Drug System</label>
+<label><input type="checkbox"> Custom Mapping</label>
+<label><input type="checkbox"> Vehicle Pack</label>
+
+<button type="submit">Submit Order</button>
+</form>
+<p id="result"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

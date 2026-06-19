@@ -1,0 +1,9 @@
+
+body{font-family:Arial,sans-serif;background:#111;color:white;margin:0}
+header{text-align:center;padding:40px;background:#1b1b1b}
+.packages{display:flex;gap:20px;justify-content:center;padding:30px;flex-wrap:wrap}
+.card{background:#222;padding:20px;border-radius:12px;width:250px}
+button{padding:10px 15px;cursor:pointer}
+.form{max-width:600px;margin:auto;padding:20px}
+input{display:block;width:100%;padding:10px;margin:10px 0}
+label{display:block;margin:10px 0}
